@@ -16,7 +16,22 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the page by modifying `src/app/page.tsx`. The page auto-updates as you edit the file.
+
+### Clerk Authentication
+
+1. Create a free Clerk account at https://clerk.com.
+2. Create a new frontend application in Clerk.
+3. Copy the Clerk Publishable Key into `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`.
+4. Copy the Clerk Frontend API into `.env.local` if required by your Clerk setup.
+
+Copy the example file and set your own keys:
+
+```bash
+copy .env.local.example .env.local
+```
+
+Then update `.env.local` with your Clerk values.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
